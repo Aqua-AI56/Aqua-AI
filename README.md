@@ -1,1 +1,1 @@
-# Aqua-AI
+# Aqua-AI-Assitant
